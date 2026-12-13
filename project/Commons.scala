@@ -36,7 +36,7 @@ object Commons extends ProjectGroup("commons") {
   val springVersion = "6.2.19"
   val typesafeConfigVersion = "1.4.10"
   val commonsIoVersion = "1.3.2" // test only
-  val scalaLoggingVersion = "3.9.6"
+  val scalaLoggingVersion = "4.0.0"
   val pekkoVersion = "1.4.0"
   val monixVersion = "3.5.2"
   val scalajsBenchmarkVersion = "0.10.0"
