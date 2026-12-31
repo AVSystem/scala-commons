@@ -1,7 +1,7 @@
 # AVSystem Commons Library for Scala
 
 [![Continuous Integration](https://github.com/AVSystem/scala-commons/actions/workflows/ci.yml/badge.svg)](https://github.com/AVSystem/scala-commons/actions/workflows/ci.yml)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.avsystem.commons/commons-core_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.avsystem.commons/commons-core_2.13)
+[![Maven Central](https://img.shields.io/maven-central/v/com.avsystem.commons/commons-core_2.12)](https://central.sonatype.com/artifact/com.avsystem.commons/commons-core_2.13)
 
 **NOTE** This library is available to the public but it's mostly used internally at AVSystem. Therefore, API may frequently change in an incompatible way.
 
